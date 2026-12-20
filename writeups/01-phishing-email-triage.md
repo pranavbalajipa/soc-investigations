@@ -30,11 +30,13 @@ A phishing alert (SOC101) fired for an email delivered to `user01@example.com`:
 
 ## 4. Decision
 
-**True positive.** The source IP was flagged on VirusTotal and the URL in the email was suspicious, so I treated the email as malicious.
+**True positive — closed at L1 (not escalated).** The source IP was flagged on VirusTotal and the URL in the email was suspicious, so I treated the email as malicious.
 
-Action taken: deleted the email in Email Security (status confirmed as Deleted) and closed the alert.
+Action taken: deleted the email in Email Security (status confirmed as Deleted), noted the limitation below, and closed the alert. No L2 escalation ticket was raised: containment was done and there was no evidence the link was clicked.
 
-## 5. Handover note (facts for L2)
+## 5. If it had needed escalation (it did not — closed at L1)
+
+Facts I would have handed to L2:
 
 - **Alert:** SOC101 Phishing Mail Detected, Event ID 87, 2021-04-04 23:00:15 +03:00.
 - **Message:** one email to `user01@example.com` from `sender@example.net`, subject "Its a Must have for your Phone", source SMTP IP `203.0.113.45`. Device action at alert time: Allowed.
