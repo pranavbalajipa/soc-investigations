@@ -14,8 +14,8 @@ All work is done in practice labs I own or am authorised to use. No real company
 
 | # | Alert | Status |
 |---|-------|--------|
-| 01 | Failed logins then a successful login | In progress |
-| 02 | Phishing email — header checks, SPF/DKIM/DMARC | Planned |
+| 01 | Phishing email — external sender, suspicious URL | [Done](writeups/01-phishing-email-triage.md) |
+| 02 | Failed logins then a successful login | Planned |
 | 03 | Internal port scan — authorised scanner or not? | Planned |
 | 04 | Word spawns PowerShell — process tree | Planned |
 | 05 | Large outbound transfer at night — backup or exfil? | Planned |
