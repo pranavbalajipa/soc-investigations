@@ -57,4 +57,4 @@ Facts I would hand to L2:
 
 ## 6. What I'd do differently
 
-I would confirm quarantine status in the mail gateway and check for other recipients in the same campaign earlier. If the sample had not been available on public sandboxes, I would detonate the ZIP/PDF in the lab sandbox before closing.
+I would confirm quarantine status in the mail gateway and check for other recipients in the same campaign earlier. I would also search the mail logs for the same sender, subject or attachment hash across the org, to make sure no other mailbox received it before the filter updated. If the sample had not been available on public sandboxes, I would detonate the ZIP/PDF in the lab sandbox before closing.
