@@ -51,4 +51,4 @@ Actions: contained `workstation01` in Endpoint Security; added the URL and desti
 
 ## 6. What I'd do differently
 
-I would check the endpoint visibility gap earlier and search Log Management for every other host hitting the same domain/IP before closing. I would also look for the email or message that delivered the link if it becomes available.
+I would check the endpoint visibility gap earlier and search Log Management for every other host hitting the same domain/IP before closing. I would also look for the email or message that delivered the link if it becomes available. If endpoint telemetry had been available, I would pull the process tree around the time of the proxy request to confirm whether the user clicked the link or a process made the call in the background.
