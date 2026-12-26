@@ -17,7 +17,7 @@ All work is done in practice labs I own or am authorised to use. No real company
 | 01 | Phishing email — external sender, suspicious URL | [Done](writeups/01-phishing-email-triage.md) |
 | 02 | Phishing URL allowed — host contained | [Done](writeups/02-phishing-url-triage.md) |
 | 03 | Phishing email with password-protected ZIP — blocked before delivery | [Done](writeups/03-phishing-attachment-triage.md) |
-| 04 | Failed logins then a successful login | Planned |
+| 04 | Failed RDP logins, then a successful login — CVE-2024-49138 exploit | [Done](writeups/04-failed-logins-successful-login.md) |
 | 05 | Internal port scan — authorised scanner or not? | Planned |
 | 06 | Word spawns PowerShell — process tree | Planned |
 | 07 | Large outbound transfer at night — backup or exfil? | Planned |
@@ -37,4 +37,4 @@ The template is in [TEMPLATE.md](TEMPLATE.md). Finished write-ups go in `writeup
 
 ## Tools
 
-Splunk · Windows Event Viewer · LetsDefend
+Splunk · Windows Event Viewer · LetsDefend · VirusTotal
